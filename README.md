@@ -1,1 +1,2 @@
-# Zadanie_pwi2
+# Zadanie_pwi2coś
+Author: Maxymilian Hasny
